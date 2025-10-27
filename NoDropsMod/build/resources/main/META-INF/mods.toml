@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[40,)"
+license="MIT"
+
+[[mods]]
+modId="nodrop"
+version="1.0.0"
+displayName="No Drop Mod"
+authors="YourName"
+description='''
+Мод, который запрещает игрокам выбрасывать предметы из инвентаря.
+'''
+
+[[dependencies.nodrop]]
+modId="forge"
+mandatory=true
+versionRange="[40.3.11,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nodrop]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.18.2,1.19)"
+ordering="NONE"
+side="BOTH"
